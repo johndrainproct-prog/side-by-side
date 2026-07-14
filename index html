@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Side by Side | North Haven Neighborhood Co-Op</title>
+    <style>
+        :root {
+            --primary: #1c3d27; /* Forest Green */
+            --secondary: #2d3748; /* Charcoal */
+            --accent: #d69e2e; /* Gold */
+            --light: #f7f9f6; /* Off-white background */
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--secondary);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--accent);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: var(--secondary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .card {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--primary);
+        }
+
+        .card-accent {
+            border-top: 4px solid var(--accent);
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--light);
+            padding-bottom: 8px;
+        }
+
+        .card-accent h2 {
+            color: #b7791f;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        li {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        li::before {
+            content: "✔";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .cta-section {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 50px 20px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+
+        .cta-section h2 {
+            color: var(--white);
+            border: none;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        @media (min-width: 576px) {
+            .btn-container {
+                flex-direction: row;
+            }
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--white);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 4px;
+            transition: background 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #b7791f;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--white);
+            color: var(--primary);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+            color: #718096;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Side by Side</h1>
+        <p>North Haven Neighborhood Co-Op</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <p>Remember the old-school neighborly spirit where communities teamed up to handle big, overwhelming chores together? We’re bringing that back. <strong>Side by Side</strong> is a 100% free volunteer group dedicated to helping our North Haven neighbors with seasonal maintenance, basic labor, and weather challenges.</p>
+        </div>
+
+        <div class="grid">
+            <!-- Services Card -->
+            <div class="card">
+                <h2>What We Can Do</h2>
+                <ul>
+                    <li><strong>Outdoor Maintenance:</strong> Clearing brush, garden weeding, and spreading mulch.</li>
+                    <li><strong>Surface Refreshes:</strong> Ground-level deck or tool shed painting/staining.</li>
+                    <li><strong>Indoor Assistance:</strong> Rearranging heavy furniture, attic/garage sorting, and moving boxes.</li>
+                    <li><strong>High-Reach Cleaning:</strong> Dusting high fans and vacuuming behind heavy appliances.</li>
+                </ul>
+            </div>
+
+            <!-- Rules Card -->
+            <div class="card card-accent">
+                <h2>Our Neighborhood Rules</h2>
+                <ul>
+                    <li><strong>Completely Apolitical:</strong> Absolutely no political gear, campaign discussions, or debates on site. We focus purely on goodwill.</li>
+                    <li><strong>Vetted on Need:</strong> We help seniors, medical workers, single parents, or anyone facing a tough spot, regardless of beliefs.</li>
+                    <li><strong>Safety First:</strong> No high ladders, no complex trade work (electrical/plumbing), and no dangerous power tools.</li>
+                    <li><strong>Zero Money Handled:</strong> Labor is 100% free. The host family supplies materials and provides a simple backyard meal afterward.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Ready to Build Community with Us?</h2>
+            <p>Whether you want to offer your muscles for a Saturday shift, or you know a local neighbor who could use a hand, we want to hear from you.</p>
+            <div class="btn-container">
+                <a href="#" class="btn">Join the Volunteer Crew</a>
+                <a href="#" class="btn btn-outline">Nominate a Project</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>Side by Side Co-Op &copy; 2026 | North Haven, Connecticut</p>
+            <p style="margin-top: 5px; font-size: 0.8rem;">Local Hands. Local Hearts. Completely Apolitical.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
